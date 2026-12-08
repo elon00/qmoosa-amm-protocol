@@ -1,6 +1,6 @@
 """Reject changed, missing, untracked or ignored SDK output after compilation."""
-from pathlib import Path
 import subprocess
+from pathlib import Path
 
 
 def clean(repo):

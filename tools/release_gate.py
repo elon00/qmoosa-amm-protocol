@@ -1,8 +1,8 @@
 """Require every named CI dependency to succeed; skipped checks never pass."""
 import argparse
-from datetime import datetime, timezone
 import json
 import os
+from datetime import datetime, timezone
 from pathlib import Path
 
 REQUIRED_JOBS = frozenset(("sdk", "contracts", "dependencies", "credentials", "codeql"))
