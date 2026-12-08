@@ -1,8 +1,8 @@
-from pathlib import Path
+import importlib.util
 import subprocess
 import tempfile
 import unittest
-import importlib.util
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("sdk_output", ROOT / "tools/check_sdk_output.py")
